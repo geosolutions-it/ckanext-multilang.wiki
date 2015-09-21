@@ -37,7 +37,7 @@ You will have to provide to the harvester the harvesting URL, which will be the 
 
     http://yourdomainname/yourservice/csw
 	
-Below a sample configuration to use for the purpose multilanguage purpose:
+Below a sample configuration to use for the multilanguage purpose:
 
 	{
 		"ckan_locales_mapping":{
