@@ -7,7 +7,9 @@ dropdown, the User will be able to edit again the same Dataset in order to speci
 new selected language.
 In this way Dataset's title and description will automatically changed simply switching the language from the CKAN's dropdonw.
  
-The ckanext-multilang provides also an harvester built on the ckanext-spatial extension, and inherits all of its functionalities.
+The ckanext-multilang provides also an harvester built on the ckanext-spatial extension, and inherits all of its functionalities. Currently an hooked branch of the stable ckanext-spatial extension is used in order to allow an after import stage functionality (used for the ckanext-multilang persistence):
+
+https://github.com/geosolutions-it/ckanext-spatial/tree/stable_official_hook
 
 Features
 --------
