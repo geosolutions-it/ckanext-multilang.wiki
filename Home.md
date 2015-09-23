@@ -64,4 +64,4 @@ edit GUI section. In this case the language selected from the canonical language
 dropdown, determines which language will be stored into the multilang DB tables.
 
 This means that multilang functionalities will be available only for configured locales in CKAN 
-configuration (ckan.locales_order and ckan.locales_offered in your production.ini file)
+configuration (ckan.locales_order and ckan.locales_offered in your production.ini file).
