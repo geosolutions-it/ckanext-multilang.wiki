@@ -47,3 +47,18 @@ Below a sample configuration to use for the multilanguage purpose:
 			"eng": "en"
 		}
 	}
+
+Usage of the multilang extension
+--------------------------------
+
+The harvest functionalities explained in the 'Features' section automatically
+localize records inside the CKAN's database for Dataset's title and abstract
+only if the  gmd:PT_FreeText is available for metadata with the gmd:LocalisedCharacterString
+element properly configured. So, at the end of an harvest procedure, the User can see the
+localized dataset titles and abstracts simply switching language from the CKAN language
+selector dropdown.
+
+Then for existing or new added Datasets, Organizations, Resources or Groups,  the User 
+can set the localized text, for titles and abstracts, directly editing this in the usual 
+edit GUI section. In this case the language selected from the canonical language selector 
+dropdown, determines which language will be stored into the multilang DB tables.
