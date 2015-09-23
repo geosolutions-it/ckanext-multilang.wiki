@@ -62,3 +62,6 @@ Then for existing or new added Datasets, Organizations, Resources or Groups,  th
 can set the localized text, for titles and abstracts, directly editing this in the usual 
 edit GUI section. In this case the language selected from the canonical language selector 
 dropdown, determines which language will be stored into the multilang DB tables.
+
+This means that multilang functionalities will be available only for configured locales in CKAN 
+configuration (ckan.locales_order and ckan.locales_offered in your production.ini file)
