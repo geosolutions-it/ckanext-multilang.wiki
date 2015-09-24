@@ -9,7 +9,7 @@ In this way Dataset's title and description will automatically changed simply sw
  
 The ckanext-multilang provides also an harvester built on the ckanext-spatial extension, and inherits all of its functionalities. Currently an hooked branch of the stable ckanext-spatial extension is used in order to allow an after import stage functionality (used for the ckanext-multilang persistence):
 
-https://github.com/geosolutions-it/ckanext-spatial/commits/stable_official_after_imp_st
+https://github.com/geosolutions-it/ckanext-spatial/tree/stable_official_after_imp_st
 
 Features
 --------
