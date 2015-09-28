@@ -95,8 +95,7 @@ in the 'package_multilang' table defined in the multilang model.
 
 ### Solr Indexing
 
-A 'before_index' defined for teh plugin' class allows the extension to automatically generate Solr indexes during the harvest operation or each time a Solr reindex 
-is launched from command line.
+A 'before_index' defined for teh plugin' class allows the extension to automatically generate Solr indexes during the harvest operation or each time a Solr reindex is launched from command line.
 
 ### Model
 
@@ -110,7 +109,7 @@ The ckanext-multilang model is composed by three new table created durign the fi
 
 ### Controllers
 
-In order to be able to provide localized contents into the CKAN's GUI, some CKAN's Controllers has been overridden (see the plugin class that define a 'before_map' whic allows the controllers override). 
+In order to be able to provide localized contents into the CKAN's GUI, some CKAN's Controllers has been overridden (see the plugin class that define a 'before_map' which allows the controllers override). 
 These controllers are the following:
 
 - Package Controller
