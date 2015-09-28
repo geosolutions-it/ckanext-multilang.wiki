@@ -68,11 +68,6 @@ configuration (ckan.locales_order and ckan.locales_offered in your production.in
 
 ## Develop with the Multilang extension
 
-### Harvester
-
-The ckanext-multilang purpose is to provide localized support for CKAN contents. Main 
-features about that involve the harvest part:
-
 ### Dataset Harvesting
 
 A proper harvester built on the ckanext-spatial extension provides a way 
