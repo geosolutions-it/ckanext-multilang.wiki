@@ -65,3 +65,58 @@ dropdown, determines which language will be stored into the multilang DB tables.
 
 This means that multilang functionalities will be available only for configured locales in CKAN 
 configuration (ckan.locales_order and ckan.locales_offered in your production.ini file).
+
+## Develop with the Multilang extension
+
+### Harvester
+
+The ckanext-multilang purpose is to provide localized support for CKAN contents. Main 
+features about that involve the harvest part:
+
+### Dataset Harvesting
+
+A proper harvester built on the ckanext-spatial extension provides a way 
+to harvest localized contents parsing the 'gmd:PT_FreeTex' metadata element.
+
+The Harvester class definition is at the following path:
+
+ckanext-multilang/ckanext/multilang/harvesters/multilang.py
+
+Main topics are:
+
+**ISOTextGroup** : The harvester define an 'ISOTextGroup' DOM element with the aim to parse the 'gmd:PT_FreeTex' child elements
+and to allow the possibility to easly retrieve localized contents from metadata.
+
+**get_package_dict** : This mothod overrides the std method of the superclass (CSWHarvester) defining an internal dict with localized contents.
+
+**after_import_stage** : This method is invoked at the end of a dataset import stage by CKAN. A customizzation of the stable ckanext-spatial allows
+the multilang harvester to override the super's method and perform persistance operations. For each package persisted by CKAN a new record will be persisted 
+in the 'package_multilang' table defined in the multilang model.
+
+### Solr Indexing
+
+A 'before_index' defined for teh plugin' class allows the extension to automatically generate Solr indexes during the harvest operation or each time a Solr reindex 
+is launched from command line.
+
+### Model
+
+The ckanext-multilang model is composed by three new table created durign the first installation of the extension:
+
+- **package_multilang** : For each package stored in CKAN (the package table) we have two records for each language configured that contains the translated text (one for title and one for the package's abstract).  
+
+- **group_multilang** : For each group/organization stored in CKAN (the group table) we have two records for each language configured that contains the translated text (one for title and one for the abstract). The group_multilang table will be populated each time the user creates or updates a group/organization from the Admin GUI.
+
+- **resource_multilang** : For each dataset's resource stored in CKAN (the resource table) we have two records for each language configured that contains the translated text (one for title and one for the abstract). The resource_multilang table will be populated each time the user creates or updates a resource from the Admin GUI.
+
+### Controllers
+
+In order to be able to provide localized contents into the CKAN's GUI, some CKAN's Controllers has been overridden (see the plugin class that define a 'before_map' whic allows the controllers override). 
+These controllers are the following:
+
+- Package Controller
+- Group Controller
+- Organization Controller
+- User Controller
+
+Only the needed methods of these controller has been overridden by the ckanext-multilang extension with the aim to dynamically manage dicts returned to the templates
+and then show localized contents into the CKAN's GUI by retrieving localized stored records form the multilang tables.
