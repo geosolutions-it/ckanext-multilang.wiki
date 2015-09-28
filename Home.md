@@ -90,7 +90,7 @@ in the 'package_multilang' table defined in the multilang model.
 
 ### Solr Indexing
 
-A 'before_index' defined for teh plugin' class allows the extension to automatically generate Solr indexes during the harvest operation or each time a Solr reindex is launched from command line.
+A 'before_index' defined for the plugin class allows to the extension to automatically generate Solr indexes during the harvest operation or each time a Solr reindex is launched from command line.
 
 ### Model
 
