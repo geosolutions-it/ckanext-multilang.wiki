@@ -117,5 +117,5 @@ These controllers are the following:
 - Organization Controller
 - User Controller
 
-Only the needed methods of these controller has been overridden by the ckanext-multilang extension with the aim to dynamically manage dicts returned to the templates
+Only the needed methods of these controllers has been overridden by the ckanext-multilang extension with the aim to dynamically manage dicts returned to the templates
 and then show localized contents into the CKAN's GUI by retrieving localized stored records form the multilang tables.
