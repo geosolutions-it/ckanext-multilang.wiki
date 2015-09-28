@@ -104,7 +104,7 @@ The ckanext-multilang model is composed by three new table created durign the fi
 
 ### Controllers
 
-In order to be able to provide localized contents into the CKAN's GUI, some CKAN's Controllers has been overridden (see the plugin class that define a 'before_map' which allows the controllers override). 
+In order to be able to provide localized contents into the CKAN's GUI, some CKAN's Controllers has been overridden (see the plugin class that define a 'before_map' which allows overwriting controllers). 
 These controllers are the following:
 
 - Package Controller
