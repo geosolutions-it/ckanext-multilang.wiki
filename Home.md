@@ -45,8 +45,15 @@ Below a sample configuration to use for the multilanguage purpose:
 		"ckan_locales_mapping":{
 			"ita": "it",
 			"eng": "en"
-		}
+		},
+                "organisation_mapping": [
+                        {"key": "pab-foreste" ,"value": "Ufficio 32.3 - Ufficio Pianificazione forestale"}
+                ]
 	}
+
+* ``ckan_locales_mapping``: defines the mapping between metadata locale (value of the locale XML attribute) and the related locale in CKAN.
+
+* ``organisation_mapping``: when you want to harvest by an organization, defines the mapping between the existing organization in CKAN (the 'key' defines the name of the organization) and the metadata 'organizationName' (with role 'owner') 
 
 Usage of the multilang extension
 --------------------------------
