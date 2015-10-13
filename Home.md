@@ -46,9 +46,9 @@ Below a sample configuration to use for the multilanguage purpose:
 			"ita": "it",
 			"eng": "en"
 		},
-                "organisation_mapping": [
-                        {"key": "pab-foreste" ,"value": "Ufficio 32.3 - Ufficio Pianificazione forestale"}
-                ]
+        "organisation_mapping": [
+                {"key": "pab-foreste" ,"value": "Ufficio 32.3 - Ufficio Pianificazione forestale"}
+        ]
 	}
 
 * ``ckan_locales_mapping``: defines the mapping between metadata locale (value of the locale XML attribute) and the related locale in CKAN.
