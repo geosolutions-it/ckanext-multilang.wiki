@@ -4,7 +4,7 @@ containing localized contents in base of the configured CKAN's locales in config
 So,  accessing the CKAN's GUI in 'en', for example, the user can create a new Dataset and automatically new localized records for that language will be created  in the multilang tables. In the same way, changing the GUI's language, from the CKAN's language dropdown, the user will be able to edit again the same Dataset in order to specify 'title' and 'description' of the Dataset for the new selected language.
 In this way Dataset's title and description will automatically changed simply switching the language from the CKAN's dropdonw.
  
-The ckanext-multilang provides also an harvester built on top on the ckanext-spatial extension, and inherits all of its functionalities.
+The ckanext-multilang provides also an harvester built on top of the ckanext-spatial extension, and inherits all of its functionalities.
 
 Features
 --------
