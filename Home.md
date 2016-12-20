@@ -11,7 +11,7 @@ Features
 
 Some extra functionalities are added, such as:
 
-- Title and Description of: Dataset, Resources, Organizations and Group can be localized simply editing or creating a new of these elements from the CKAN's Admin GUI.
+- Title and Description of: Dataset, Resources, Tags, Organizations and Group can be localized simply editing or creating a new of these elements from the CKAN's Admin GUI.
 - The ckanext-multilang provides also an harvester built on the ckanext-spatial extension, and inherits all of its functionalities.
 With this harvester, localized content for Dataset in CKAN can be retrieved form metadata that contains the gmd:PT_FreeText XML element.
 
