@@ -105,6 +105,6 @@ The ckanext-multilang model is composed by four new table created durign the fir
 
 ### Controllers
 
-The ckanext-multilang extension implements the IPackageController to manage the most part of the hooks method and thet manage localized information. 
+The ckanext-multilang extension implements the IPackageController to manage the most part of the hooks methods and then manage also the localized information. 
 
-Some other bheavior are currently managed by overriding the CKAN's package controller. Only the needed methods of this controllers are been overridden by the ckanext-multilang extension with the aim to dynamically manage dicts returned to the templates and then show localized contents into the CKAN's GUI.
+Some other behaviors are currently managed by overriding the CKAN's package controller. Only the needed methods of this controllers are been overridden by the ckanext-multilang extension, with the aim to dynamically manage dicts returned to the templates and then show localized contents into the CKAN's GUI.
