@@ -1,5 +1,5 @@
 The ckanext-multilang CKAN's extension provides a way to localize your CKAN's title and description 
-contents for: Dataset, Resources, Organizations, Groups and Tags. This extension creates some new DB tables for this purpose 
+contents for: **Dataset**, **Resources**, **Organizations**, **Group**s and **Tags**. This extension creates some new DB tables for this purpose 
 containing localized contents in base of the configured CKAN's locales in configuration (the production.ini file).
 So,  accessing the CKAN's GUI in 'en', for example, the user can create a new Dataset and automatically new localized records for that language will be created  in the multilang tables. In the same way, changing the GUI's language, from the CKAN's language dropdown, the user will be able to edit again the same Dataset in order to specify 'title' and 'description' of the Dataset for the new selected language.
 In this way Dataset's title and description will automatically changed simply switching the language from the CKAN's dropdonw.
