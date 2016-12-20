@@ -52,7 +52,7 @@ Below a sample configuration to use for the multilanguage purpose:
 
 * ``organisation_mapping``: when you want to harvest by an organization, defines the mapping between the existing organization in CKAN (the 'key' defines the name of the organization) and the metadata 'organizationName' (with role 'owner') 
 
-* More available configuration properties can be found in the `ckanext-geonetwork WIKI <https://github.com/geosolutions-it/ckanext-geonetwork/wiki#configuration>`_
+* More available configuration properties can be found in the [ckanext-geonetwork WIKI](https://github.com/geosolutions-it/ckanext-geonetwork/wiki#configuration>)
 
 Usage of the multilang extension
 --------------------------------
