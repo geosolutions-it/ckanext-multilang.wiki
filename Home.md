@@ -93,7 +93,7 @@ A 'before_index' defined for the plugin class allows the extension to automatica
 
 ### Model
 
-The ckanext-multilang model is composed by three new table created durign the first installation of the extension:
+The ckanext-multilang model is composed by four new table created durign the first installation of the extension:
 
 - **package_multilang** : For each package stored in CKAN (the package table) we have two records for each language configured that contains the translated text (one for title and one for the package's abstract).  
 
