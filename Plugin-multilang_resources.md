@@ -37,6 +37,8 @@ ckanext.multilang.localized_resources = true
 
 ```
 
+**Note** This plugin implements `IDatasetForm` interface, meaning it can't be used with any other plugin that implements this interface. One exception here is `dcatapit_pkg` plugin, which can be used along with `multilang_resources`. In this case, dcatapit extension takes over implementation of interface reusing methods from `multilang_resources` plugin.
+
 Available languages
 ===================
 
