@@ -1,4 +1,4 @@
-Multilang_resources plugin
+Plugin multilang_resources
 --------------------------
 
 
