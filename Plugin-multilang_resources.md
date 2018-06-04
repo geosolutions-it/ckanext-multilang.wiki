@@ -1,7 +1,3 @@
-Plugin multilang_resources
---------------------------
-
-
 Purpose of plugin
 =================
 
