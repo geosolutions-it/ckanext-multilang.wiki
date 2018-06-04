@@ -37,7 +37,7 @@ ckanext.multilang.localized_resources = true
 
 ```
 
-**Note** This plugin implements `IDatasetForm` interface, meaning it can't be used with any other plugin that implements this interface. One exception here is `dcatapit_pkg` plugin, which can be used along with `multilang_resources`. In this case, dcatapit extension takes over implementation of interface reusing methods from `multilang_resources` plugin.
+**Note** This plugin implements `IDatasetForm` interface, meaning it can't be used with any other plugin that implements this interface. One exception here is [`dcatapit_pkg` plugin](https://github.com/geosolutions-it/ckanext-dcatapit#installation), which can be used along with `multilang_resources`. In this case, [dcatapit extension](https://github.com/geosolutions-it/ckanext-dcatapit#installation) takes over implementation of interface reusing methods from `multilang_resources` plugin.
 
 Available languages
 ===================
@@ -51,5 +51,5 @@ After enabling plugin, in resource edit form you can specify for which language 
 
 ![image](https://user-images.githubusercontent.com/116021/40500174-4c7593fa-5f84-11e8-8c1f-26d839698cae.png)
 
-Resources which will have language specified will be shown for selected languages only. Resources which don't have language specified (or `All languages` was selected), will be displayed for all users, independently from language selected in UI.
+Resources which will have language specified will be shown for selected languages only. Resources which don't have language specified (or `All languages` was selected), will be displayed for all users, independently from the language selected in UI.
 
